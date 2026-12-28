@@ -1,0 +1,41 @@
+{
+  "food": {
+    "labels": ["apple", "banana", "orange", "pear", "carrot", "avocado", "lemon", "cucumber", "onion", "mango", "tomato", "potato", "broccoli", "cauliflower", "cabbage", "grapes", "watermelon", "pineapple", "strawberry", "bread", "pizza", "sandwich", "eggshell", "cooked_rice", "orange_peel"],
+    "category": "wet_waste",
+    "action": "separate_food",
+    "bin_type": "green_wet",
+    "instruction": "Keep edible food. Remove stickers and packaging from discarded food scraps and put them in wet waste."
+  },
+  "paper": {
+    "labels": ["cardboard", "newspaper", "paper", "paper_bag", "envelope", "magazine", "notebook", "egg_carton"],
+    "category": "dry_waste",
+    "action": "reuse_or_recycle",
+    "bin_type": "blue_dry",
+    "instruction": "Reuse if possible. Flatten clean, dry paper or cardboard for dry collection.",
+    "warning": "Keep food-soiled or coated pieces separate and check local acceptance."
+  },
+  "packaging": {
+    "labels": ["soda_can", "tin_can", "glass_jar", "plastic_bag", "plastic_container", "milk_carton", "milk_pouch", "food_wrapper", "bottle_cap", "aluminium_foil", "plastic_straw", "toothpaste_tube"],
+    "category": "dry_waste",
+    "action": "check_and_separate",
+    "bin_type": "blue_dry",
+    "instruction": "Empty food or drink residue. Keep clean, dry packaging for dry collection. Check which materials your collector accepts.",
+    "warning": "Keep broken glass and chemical containers separate from ordinary dry waste."
+  },
+  "electronics": {
+    "labels": ["cell_phone", "laptop", "keyboard", "mouse", "remote_control", "headphones", "usb_cable", "phone_charger", "power_bank", "computer_monitor", "tablet", "calculator", "electric_fan", "camera", "printer"],
+    "category": "e_waste",
+    "action": "e_waste_drop_off",
+    "bin_type": "red_hazardous",
+    "instruction": "Reuse or repair if possible. Take discarded electronics to an authorized e-waste collection point.",
+    "warning": "The red marker means separate collection. Keep electronics out of household bins."
+  },
+  "reuse": {
+    "labels": ["backpack", "handbag", "shoe", "t_shirt", "jeans", "towel", "sweater"],
+    "category": "dry_waste",
+    "action": "donate_or_check",
+    "bin_type": "blue_dry",
+    "instruction": "Donate usable items. Keep worn items clean and dry and ask about textile or accessory collection before discarding.",
+    "warning": "Confirm local acceptance before adding to dry waste."
+  }
+}
